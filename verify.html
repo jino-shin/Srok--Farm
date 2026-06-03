@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+    <div class="phone-container">
+        <a href="phone.html" class="back-btn">&larr;</a>
+        
+        <div class="hero-illustration">
+            <img src="assets/buyer.jpg" alt="Verify">
+        </div>
+        
+        <h1>Verify Code</h1>
+        <p>Please enter the 4-digit code sent to your phone number.</p>
+        
+        <p id="display-code" style="color: #689f38; font-weight: bold; text-align: center; font-size: 1.2rem;"></p>
+        
+        <div class="otp-input">
+            <input type="text" maxlength="1" pattern="\d*">
+            <input type="text" maxlength="1" pattern="\d*">
+            <input type="text" maxlength="1" pattern="\d*">
+            <input type="text" maxlength="1" pattern="\d*">
+        </div>
+        
+        <button type="button" id="verify-btn" class="btn-next">Verify</button>
+        
+        <p style="text-align: center; margin-top: 10px;">
+            Didn't receive it? <a href="#" onclick="generateMockCode()">Resend</a>
+        </p>
+    </div>
+
+<script>
+    // 1. Generate the random code when the page loads
+    let currentCode = "";
+
+    function generateMockCode() {
+        currentCode = Math.floor(1000 + Math.random() * 9000).toString(); 
+        document.getElementById('display-code').innerText = "Code: " + currentCode;
+        console.log("The secret code is: " + currentCode);
+    }
+
+    // Call the function once when the page starts
+    generateMockCode();
+
+    // 2. Logic for when the Verify button is clicked
+    document.getElementById('verify-btn').addEventListener('click', function() {
+        const inputs = document.querySelectorAll('.otp-input input');
+        let enteredCode = "";
+        inputs.forEach(input => enteredCode += input.value);
+
+        if (enteredCode === currentCode) {
+            alert("Verification Successful!");
+            // Redirect directly to your Home page
+            window.location.href = 'home.html'; 
+        } else {
+            alert("Incorrect code. Please try again.");
+        }
+    });
+</script>
+</body>
+</html>

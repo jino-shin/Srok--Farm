@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Srok Farm Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Hello, Farmer</h1>
+            <p>What would you like to list today?</p>
+        </header>
+
+        <input type="text" class="search-bar" placeholder="Search anything here" onkeyup="filterProducts()">
+<div class="category-row">
+</div>
+<div id="product-list">
+<!-- Vegetables Group -->
+        <h2>Vegetables</h2>
+        <div class="product-grid" id="vegetables">
+            <!-- Paste your 14 vegetable cards here -->
+             <div class="product-card"><img src="assets/tomato.jpg"><p><strong>Tomato</strong></p><p>$1.50/kg</p><small>📞 012 345 678</small></div>
+<div class="product-card"><img src="assets/cucucumber.jpg"><p><strong>Cucumber</strong></p><p>$0.80/kg</p><small>📞 012 345 679</small></div>
+<div class="product-card"><img src="assets/lettuce.jpg"><p><strong>Cabbage</strong></p><p>$1.20/kg</p><small>📞 012 345 680</small></div>
+<div class="product-card"><img src="assets/morning glory.jpg"><p><strong>Morning Glory</strong></p><p>$0.50/kg</p><small>📞 012 345 681</small></div>
+<div class="product-card"><img src="assets/brocoli.jpg"><p><strong>Broccoli</strong></p><p>$2.50/kg</p><small>📞 012 345 682</small></div>
+<div class="product-card"><img src="assets/carrot.jpg"><p><strong>Carrot</strong></p><p>$0.90/kg</p><small>📞 012 345 683</small></div>
+<div class="product-card"><img src="assets/salad.jpg"><p><strong>Lettuce</strong></p><p>$1.00/kg</p><small>📞 012 345 684</small></div>
+<div class="product-card"><img src="assets/chilli.jpg"><p><strong>Chili</strong></p><p>$3.00/kg</p><small>📞 012 345 685</small></div>
+<div class="product-card"><img src="assets/eggplant.jpg"><p><strong>Eggplant</strong></p><p>$1.10/kg</p><small>📞 012 345 686</small></div>
+<div class="product-card"><img src="assets/onion.jpg"><p><strong>Onion</strong></p><p>$1.30/kg</p><small>📞 012 345 687</small></div>
+<div class="product-card"><img src="assets/garlic.jpg"><p><strong>Garlic</strong></p><p>$4.00/kg</p><small>📞 012 345 688</small></div>
+<div class="product-card"><img src="assets/pumkin.jpg"><p><strong>Pumpkin</strong></p><p>$2.00/kg</p><small>📞 012 345 689</small></div>
+<div class="product-card"><img src="assets/corn.jpg"><p><strong>Corn</strong></p><p>$0.70/kg</p><small>📞 012 345 690</small></div>
+<div class="product-card"><img src="assets/potato.jpg"><p><strong>Potato</strong></p><p>$1.10/kg</p><small>📞 012 345 691</small></div>
+        </div>
+        <!-- Fruits Group -->
+        <h2>Fruits</h2>
+        <div class="product-grid" id="fruits">
+            <!-- Paste your 14 fruit cards here -->
+             <div class="product-card"><img src="assets/mangoes.jpg"><p><strong>Mango</strong></p><p>$2.50/kg</p><small>📞 012 345 700</small></div>
+<div class="product-card"><img src="assets/bannana.jpg"><p><strong>Banana</strong></p><p>$1.20/kg</p><small>📞 012 345 701</small></div>
+<div class="product-card"><img src="assets/watermelon.jpg"><p><strong>Watermelon</strong></p><p>$3.00/kg</p><small>📞 012 345 702</small></div>
+<div class="product-card"><img src="assets/pineapple.jpg"><p><strong>Pineapple</strong></p><p>$2.80/kg</p><small>📞 012 345 703</small></div>
+<div class="product-card"><img src="assets/papaya.jpg"><p><strong>Papaya</strong></p><p>$2.20/kg</p><small>📞 012 345 704</small></div>
+<div class="product-card"><img src="assets/dragon fruit.jpg"><p><strong>Dragon Fruit</strong></p><p>$3.50/kg</p><small>📞 012 345 705</small></div>
+<div class="product-card"><img src="assets/coconut.jpg"><p><strong>Coconut</strong></p><p>$1.50/kg</p><small>📞 012 345 706</small></div>
+<div class="product-card"><img src="assets/guava.jpg"><p><strong>Guava</strong></p><p>$1.80/kg</p><small>📞 012 345 707</small></div>
+<div class="product-card"><img src="assets/pomelo.jpg"><p><strong>Pomelo</strong></p><p>$4.00/kg</p><small>📞 012 345 708</small></div>
+<div class="product-card"><img src="assets/durain.jpg"><p><strong>Durian</strong></p><p>$10.00/kg</p><small>📞 012 345 709</small></div>
+<div class="product-card"><img src="assets/rabutan.jpg"><p><strong>Rambutan</strong></p><p>$2.00/kg</p><small>📞 012 345 710</small></div>
+<div class="product-card"><img src="assets/mangoesteen.jpg"><p><strong>Mangosteen</strong></p><p>$3.00/kg</p><small>📞 012 345 711</small></div>
+<div class="product-card"><img src="assets/orange.jpg"><p><strong>Orange</strong></p><p>$1.50/kg</p><small>📞 012 345 712</small></div>
+<div class="product-card"><img src="assets/grape.jpg"><p><strong>Grape</strong></p><p>$4.50/kg</p><small>📞 012 345 713</small></div>
+             
+    </div>
+
+    <!-- Fixed Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="home.html" class="nav-item">Home</a>
+        <a href="sell.html" class="nav-item">Farmer</a>
+        <a href="orders.html" class="nav-item">Buyer</a>
+        <a href="profile.html" class="nav-item">Profile</a>
+    </div>
+
+</body>
+</html>

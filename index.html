@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Loading...</title>
+</head>
+<body>
+    <div class="app-container" style="justify-content: center; align-items: center; display: flex;">
+        <img src="assets/photo_2026-06-02_16-22-49.jpg" class="logo" alt="Logo">
+    </div>
+
+    <script>
+        // Use window.onload to ensure the browser is ready
+        window.onload = function() {
+            setTimeout(function() {
+                console.log("Redirecting..."); // Check console (F12) to see if this runs
+                window.location.href = "onboarding.html";
+            }, 3000);
+        };
+    </script>
+</body>
+</html>
